@@ -3,6 +3,8 @@
 MI’lefiz is a multiplayer game developed as part of the **Software Engineering module (Project 2025/26)**. It is based on the classic board game **Malefiz**, extended with additional mechanics and modern multiplayer features.  
 The project focuses on clean, extensible architecture, continuous development using Scrum, and a fully functional full-stack application with a dedicated game server.
 
+[Demovideo](https://drive.google.com/file/d/17DWhEuC219OTcqqtYuiYgrNdgoM0TNbx/view?usp=sharing)
+
 ---
 
 ## Project Concept
